@@ -1,0 +1,28 @@
+{
+  "title": "Autenticación fallida múltiple en SSH",
+  "severity": "medium",
+  "summary": [
+    "Se ha detectado un posible ataque de fuerza bruta en la cuenta test al intentar acceder a través del servicio sshd.",
+    "El agente ubuntu-desktop-01 informa que se han realizado 30 intentos fallidos en el último minuto.",
+    "No dispongo de suficiente información para determinar si este es un incidente real o no. Se recomienda revisar los logs del sistema y verificar la integridad del servicio sshd."
+  ],
+  "ioc": {
+    "ips": [
+      "203.0.113.50"
+    ],
+    "domains": [],
+    "hashes": [],
+    "urls": []
+  },
+  "recommended_actions": [
+    "Revisar los logs del sistema para identificar el posible incidente",
+    "Verificar la integridad del servicio sshd y su configuración",
+    "Investigar el origen de la conexión sospechosa"
+  ],
+  "false_positive_likelihood": 20,
+  "rationale": [
+    "La regla de Wazuh que generó esta alerta es para detectar fuerza bruta en autenticaciones SSH.",
+    "El número de intentos fallidos y el tiempo transcurrido pueden indicar un ataque",
+    "No se cuenta con suficiente información para excluir la posibilidad de un incidente"
+  ]
+}

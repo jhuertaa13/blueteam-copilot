@@ -1,0 +1,20 @@
+{
+  "title": "Vulnerabilidad crítica en servidor Java",
+  "severity": "critical",
+  "summary": "Se ha detectado una vulnerabilidad crítica en un servicio de Java con versión desconocida. El servicio está expuesto a través del puerto 443/tcp y se encuentra en el host 10.0.0.20. La vulnerabilidad puede permitir la ejecución remota.",
+  "ioc": {
+    "ips": [
+      "10.0.0.20"
+    ],
+    "domains": [],
+    "hashes": [],
+    "urls": []
+  },
+  "recommended_actions": [
+    "Revisar y actualizar el servicio Java a una versión segura",
+    "Aplicar parches relevantes para la vulnerabilidad CVE-2021-44228",
+    "Reevaluar la configuración de seguridad del servidor"
+  ],
+  "false_positive_likelihood": 20,
+  "rationale": "La vulnerabilidad crítica detectada puede permitir una ejecución remota, lo que aumenta significativamente el riesgo de seguridad. Es importante aplicar parches y actualizar el servicio Java para prevenir ataques."
+}

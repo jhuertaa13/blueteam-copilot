@@ -1,0 +1,16 @@
+{
+  "source": "openvas",
+  "timestamp": "2025-12-16T12:30:00Z",
+  "target": "10.0.0.20",
+  "port": "443/tcp",
+  "nvt": "Example Critical TLS Vulnerability",
+  "cvss": 9.8,
+  "cve": ["CVE-2021-44228"],
+  "summary": "Servicio expuesto con vulnerabilidad crítica que permite ejecución remota.",
+  "evidence": {
+    "product": "Java",
+    "service": "WebApp",
+    "detected_version": "Unknown"
+  }
+}
+

@@ -1,0 +1,18 @@
+{
+  "source": "wazuh",
+  "timestamp": "2025-12-16T12:10:00Z",
+  "agent": "ubuntu-desktop-01",
+  "rule": {
+    "id": "5710",
+    "level": 10,
+    "description": "Multiple authentication failures"
+  },
+  "data": {
+    "user": "test",
+    "src_ip": "203.0.113.50",
+    "attempts": 30,
+    "window_seconds": 180,
+    "service": "sshd"
+  }
+}
+

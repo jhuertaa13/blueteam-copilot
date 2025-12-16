@@ -1,0 +1,15 @@
+{
+  "source": "suricata",
+  "timestamp": "2025-12-16T12:00:00Z",
+  "src_ip": "203.0.113.50",
+  "dest_ip": "10.0.0.10",
+  "dest_port": 22,
+  "signature": "ET SCAN Possible SSH Brute Force",
+  "severity": 2,
+  "proto": "TCP",
+  "extra": {
+    "attempts": 45,
+    "window_seconds": 120
+  }
+}
+

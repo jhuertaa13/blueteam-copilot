@@ -1,0 +1,27 @@
+{
+  "title": "Multiple authentication failures on sshd service",
+  "severity": "high",
+  "summary": [
+    "Se han detectado múltiples intentos de autenticación fallidos en el servicio sshd en la máquina ubuntu-desktop-01.",
+    "El agente informa que se han producido 30 intentos de autenticación fallidos en los últimos 180 segundos.",
+    "No se proporcionan IOCs."
+  ],
+  "ioc": {
+    "ips": [
+      "203.0.113.50"
+    ],
+    "domains": [],
+    "hashes": [],
+    "urls": []
+  },
+  "recommended_actions": [
+    "Revisar las configuraciones de seguridad del servicio sshd",
+    "Verificar si hay algún problema con la autenticación en el servicio sshd",
+    "Investigar la posible causa del aumento de intentos de autenticación fallidos"
+  ],
+  "false_positive_likelihood": 20,
+  "rationale": [
+    "El aumento de intentos de autenticación fallidos puede ser indicativo de un ataque de fuerza bruta o una configuración insegura.",
+    "Es importante revisar las configuraciones de seguridad del servicio sshd y verificar si hay algún problema con la autenticación."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2025-12-16T12:10:00Z",
+  "rule": {
+    "id": "5710",
+    "level": 10,
+    "description": "Multiple authentication failures"
+  },
+  "agent": {
+    "id": "001",
+    "name": "ubuntu-desktop-01",
+    "ip": "10.0.0.10"
+  },
+  "data": {
+    "srcip": "203.0.113.50",
+    "user": "test",
+    "service": "sshd",
+    "attempts": 30,
+    "window_seconds": 180
+  }
+}

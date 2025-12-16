@@ -1,0 +1,28 @@
+{
+  "title": "Posibles intentos de acceso no autorizados",
+  "severity": "medium",
+  "summary": [
+    "El agente ubuntu-desktop-01 ha detectado múltiples intentos de autenticación en el servicio SSH.",
+    "Se han producido 30 intentos fallidos en los últimos 180 segundos desde la dirección IP 203.0.113.50.",
+    "Es posible que se estén realizando intentos de acceso no autorizados a la máquina."
+  ],
+  "ioc": {
+    "ips": [
+      "10.0.0.10",
+      "203.0.113.50"
+    ],
+    "domains": [],
+    "hashes": [],
+    "urls": []
+  },
+  "recommended_actions": [
+    "Investigar la causa de los intentos fallidos y asegurarse de que no se han dejado las credenciales por defecto en el servicio SSH.",
+    "Revisar el registro de acceso de la máquina para detectar cualquier actividad sospechosa",
+    "Considerar implementar un sistema de detección de intrusiones más robusto"
+  ],
+  "false_positive_likelihood": 20,
+  "rationale": [
+    "La regla de Wazuh ha detectado múltiples intentos fallidos en el servicio SSH, lo que podría indicar intentos de acceso no autorizados.",
+    "Es importante investigar y determinar la causa real de los intentos fallidos para evitar falsos positivos."
+  ]
+}
